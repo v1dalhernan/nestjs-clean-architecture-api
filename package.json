@@ -80,8 +80,5 @@
     ],
     "coverageDirectory": "../coverage",
     "testEnvironment": "node"
-  },
-  "overrides": {
-    "tar": "^8.1.6"
   }
 }
